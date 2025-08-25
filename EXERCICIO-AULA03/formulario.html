@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario</title>
+    <link rel="stylesheet" href="" />
+  </head>
+  <body>
+    <form>
+      <div>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required />
+      </div>
+
+      <div>
+        <label for="sobrenome">Sobrenome:</label>
+        <input type="text" id="sobrenome" name="sobrenome" required />
+      </div>
+      <div>
+        <label for="nomeMae">Nome da Mãe:</label>
+        <input type="text" id="nomeMae" name="nomeMae" required />
+      </div>
+
+      <div>
+        <label for="nomePai">Nome do Pai:</label>
+        <input type="text" id="nomePai" name="nomePai" required />
+      </div>
+      <div>
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+      <div>
+        <label for="senha">Senha:</label>
+        <input type="password" id="senha" name="senha" required />
+      </div>
+      <div>
+        <label for="telefone">Telefone:</label>
+        <input
+          type="text"
+          id="telefone"
+          name="telefone"
+          placeholder="()"
+          required
+        />
+      </div>
+      <div>
+        <label for="endereco">Endereço</label>
+        <input
+          type="text"
+          id="endereco"
+          name="endereco"
+          placeholder="Endereço"
+          required
+        />
+        <label for="numero"></label>
+        <input
+          type="text"
+          id="numero"
+          name="numero"
+          placeholder="Número"
+          required
+        />
+        <label for="bairro"></label>
+        <input
+          type="text"
+          id="bairro"
+          name="bairro"
+          placeholder="Bairro"
+          required
+        />
+        <label for="cidade"></label>
+        <input
+          type="text"
+          id="cidade"
+          name="cidade"
+          placeholder="Cidade"
+          required
+        />
+        <label for="estado"></label>
+        <input
+          type="text"
+          id="estado"
+          name="estado"
+          placeholder="Estado"
+          required
+        />
+        <label for="cep"></label>
+        <input type="text" id="cep" name="cep" placeholder="CEP" required />
+      </div>
+      <div>
+        <label for="data-nascimento">Data de Nascimento:</label>
+        <input
+          type="date"
+          id="data-nascimento"
+          name="data-nascimento"
+          required
+        />
+      </div>
+      <div>
+        <label for="horaNascimento">Hora do Nascimento</label>
+        <input type="time" id="horaNascimento" name="horaNascimento" required />
+      </div>
+      <div>
+        <label for="genero">Gênero:</label>
+        <select id="genero" name="genero" required>
+          <option value="">Selecione</option>
+          <option value="masculino">Masculino</option>
+          <option value="feminino">Feminino</option>
+          <option value="outro">Outro</option>
+        </select>
+      </div>
+      <div>
+        <label for="interesses">Interesses:</label>
+        <input
+          type="checkbox"
+          id="interesse1"
+          name="interesses"
+          value="tecnologia"
+        />
+        <label for="interesse1">Tecnologia</label>
+        <input
+          type="checkbox"
+          id="interesse2"
+          name="interesses"
+          value="esportes"
+        />
+        <label for="interesse2">Esportes</label>
+        <input type="checkbox" id="interesse3" name="interesses" value="arte" />
+        <label for="interesse3">Arte</label>
+      </div>
+      <div>
+        <label for="satisfacao">Satisfação</label>
+        <input type="range" name="satisfacao" id="satufacao" min="0" max="10" />
+      </div>
+      <div>
+        <label for="cor">Cor Favorita</label>
+        <input type="color" name="cor" id="cor" />
+      </div>
+      <div>
+        <label for="comentarios">Comentários:</label>
+        <textarea
+          id="comentarios"
+          name="comentarios"
+          rows="4"
+          cols="50"
+        ></textarea>
+      </div>
+      <div>
+        <label for="arquivo">Enviar Arquivo:</label>
+        <input type="file" id="arquivo" name="arquivo" />
+      </div>
+      <div>
+        <p>Area Escolhida</p>
+        <input type="radio" id="area1" name="area" value="tecnologia" checked />
+        <label for="area1">Tecnologia</label>
+
+        <input type="radio" id="area2" name="area" value="saude" />
+        <label for="area2">Saúde</label>
+
+        <input type="radio" id="area3" name="area" value="educacao" />
+        <label for="area3">Educação</label>
+      </div>
+      <div>
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpar</button>
+      </div>
+      <div>
+        <p>Este é um formulário de exemplo para a aula 03.</p>
+        <p>Preencha os campos e envie para testar.</p>
+      </div>
+    </form>
+  </body>
+</html>

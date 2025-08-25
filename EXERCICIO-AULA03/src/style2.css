@@ -1,0 +1,65 @@
+/* Estilos para o corpo da página */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  display: flex; /* Usar flexbox para centralizar e alinhar os itens */
+  flex-direction: row; /* Alinha os itens em uma linha (padrão) */
+  justify-content: center; /* Centraliza horizontalmente os botões */
+  align-items: center; /* Centraliza verticalmente na viewport */
+  min-height: 100vh; /* Garante que o body ocupe toda a altura da viewport */
+  margin: 0;
+  background-color: #e9ecef; /* Cor de fundo suave */
+  gap: 20px; /* Espaço entre os links/botões */
+  flex-wrap: wrap; /* Permite que os botões quebrem a linha em telas menores */
+}
+
+/* Estilos para todos os links (como botões) */
+a {
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #007bff; /* Azul primário */
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-size: 1.1em;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease,
+    box-shadow 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  display: inline-block; /* Essencial para aplicar padding e margin */
+  min-width: 200px; /* Garante uma largura mínima para os botões */
+  text-align: center; /* Centraliza o texto dentro do botão */
+}
+
+/* Efeito ao passar o mouse sobre os links */
+a:hover {
+  background-color: #0056b3; /* Azul mais escuro no hover */
+  transform: translateY(-3px); /* Efeito de "levantar" */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3); /* Sombra mais intensa */
+}
+
+/* Efeito quando o link é clicado (ativo) */
+a:active {
+  background-color: #004085; /* Azul ainda mais escuro ao clicar */
+  transform: translateY(0); /* Volta à posição original */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); /* Sombra mais suave */
+}
+
+/* Estilo para links que já foram visitados (opcional) */
+a:visited {
+  color: #dddddd; /* Uma cor ligeiramente diferente para links visitados */
+  background-color: #0069d9;
+}
+
+/* --- Responsividade para telas menores --- */
+@media (max-width: 600px) {
+  body {
+    flex-direction: column; /* Em telas pequenas, os botões ficam um abaixo do outro */
+    gap: 15px; /* Ajusta o espaçamento */
+  }
+
+  a {
+    width: 80%; /* Ocupa 80% da largura da tela */
+    min-width: unset; /* Remove a largura mínima para flexibilidade */
+    padding: 12px 20px; /* Ajusta o padding */
+    font-size: 1em;
+  }
+}

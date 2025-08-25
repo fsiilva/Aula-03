@@ -1,0 +1,143 @@
+/* Estilos Gerais para todas as tabelas */
+table {
+  width: 80%; /* Largura padrão para as tabelas */
+  margin: 20px auto; /* Centraliza a tabela */
+  border-collapse: collapse; /* Colapsa as bordas das células */
+  font-family: Arial, sans-serif; /* Fonte legível */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Sombra suave para destacar a tabela */
+}
+
+/* Estilos para o cabeçalho da tabela */
+thead {
+  background-color: #4caf50; /* Verde vibrante */
+  color: white;
+}
+
+th,
+td {
+  padding: 12px 15px; /* Espaçamento interno nas células */
+  text-align: left; /* Alinhamento do texto à esquerda */
+  border: 1px solid #ddd; /* Borda leve para as células */
+}
+
+/* Estilos para linhas pares e ímpares (zebra striping) */
+tbody tr:nth-child(even) {
+  background-color: #f2f2f2; /* Cinza claro para linhas pares */
+}
+
+/* Efeito hover nas linhas */
+tbody tr:hover {
+  background-color: #ddd; /* Um pouco mais escuro ao passar o mouse */
+  cursor: pointer;
+}
+
+/* Estilos para o rodapé da tabela */
+tfoot {
+  background-color: #f2f2f2;
+  font-weight: bold;
+  text-align: center;
+}
+
+tfoot td {
+  padding: 10px;
+  background-color: #e0e0e0;
+}
+
+/* --- Tabelas específicas --- */
+
+/* Estilo para a segunda tabela com bordas mais marcadas */
+.table-bordered {
+  border: 2px solid #333; /* Borda mais escura ao redor da tabela */
+}
+
+.table-bordered th,
+.table-bordered td {
+  border: 1px solid #555; /* Bordas internas mais visíveis */
+}
+
+/* Estilo para a terceira tabela (width: 100%, text-align: center) */
+.table-full-width {
+  width: 100%;
+  text-align: center;
+}
+
+.table-full-width th,
+.table-full-width td {
+  text-align: center; /* Centraliza o texto em todas as células */
+}
+
+/* Estilo para a tabela de produtos */
+.product-table thead {
+  background-color: #007bff; /* Azul vibrante para produtos */
+}
+
+.product-table tbody tr:nth-child(even) {
+  background-color: #e6f2ff; /* Azul claro para linhas pares da tabela de produtos */
+}
+
+.product-table tbody tr:hover {
+  background-color: #cce0ff; /* Azul um pouco mais escuro ao passar o mouse */
+}
+
+/* --- Responsividade (para telas menores) --- */
+
+@media screen and (max-width: 768px) {
+  table {
+    width: 95%; /* Ocupa mais espaço em telas menores */
+    display: block; /* Permite que a tabela se comporte como bloco */
+    overflow-x: auto; /* Adiciona scroll horizontal se o conteúdo for muito largo */
+    white-space: nowrap; /* Evita que o texto quebre em várias linhas */
+  }
+
+  /* Para tornar a tabela mais "empilhada" em dispositivos móveis */
+  .table-full-width,
+  .product-table {
+    display: block;
+  }
+
+  .table-full-width thead,
+  .product-table thead {
+    display: none; /* Esconde o cabeçalho original */
+  }
+
+  .table-full-width tr,
+  .product-table tr {
+    display: block;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+  }
+
+  .table-full-width td,
+  .product-table td {
+    display: block;
+    text-align: right;
+    padding-left: 50%; /* Espaço para o "label" */
+    position: relative;
+  }
+
+  .table-full-width td::before,
+  .product-table td::before {
+    content: attr(data-label); /* Usa o atributo data-label como "label" */
+    position: absolute;
+    left: 10px;
+    width: 45%;
+    padding-right: 10px;
+    white-space: nowrap;
+    text-align: left;
+    font-weight: bold;
+  }
+
+  /* É preciso adicionar data-label no HTML para essa responsividade */
+  /* Exemplo: <td data-label="Nome">João</td> */
+
+  .table-full-width tfoot,
+  .product-table tfoot {
+    display: block;
+  }
+
+  .table-full-width tfoot td,
+  .product-table tfoot td {
+    text-align: center;
+    padding-left: 0;
+  }
+}

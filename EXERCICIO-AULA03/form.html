@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/formulario.css" />
+    <title>Formulário</title>
+  </head>
+  <body>
+    <form>
+      <div>
+        <label for="nome">Nome:</label>
+        <input type="text" name="nome" id="nome" placeholder="Digite seu nome" required/>
+      </div>
+
+      <br />
+
+      <div>
+        <label for="sobrenome">Sobrenome:</label>
+        <input type="text" name="sobrenome" id="sobrenome" placeholder="Digite seu sobrenome"/>
+      </div>
+
+      <br />
+
+      <div>
+        <label for="nomeMae">Nome da mãe:</label>
+        <input type="text" name="nomeMae" id="nomeMae" placeholder="Digite o nome da sua mãe"/>
+      </div>
+
+      <br />
+
+      <div>
+        <label for="nomePai">Nome do pai:</label>
+        <input type="text" name="nomePai" id="nomePai" />
+      </div>
+
+      <br />
+
+      <div>
+        <label for="dataNascimento">Data de nascimento:</label>
+        <input type="date" name="dataNascimento" id="dataNascimento" />
+      </div>
+
+      <br />
+
+      <div>
+        <label for="horaNascimento">Hora do nascimento:</label>
+        <input type="time" name="horaNascimento" id="horaNascimento" />
+      </div>
+
+      <br />
+
+      <div>
+        <label for="dataCadastro">Data do cadastro:</label>
+        <input type="datetime-local" name="dataCadastro" id="dataCadastro" />
+      </div>
+
+      <br />
+
+      <div>
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" />
+      </div>
+
+      <br />
+
+      <div>
+        <label for="senha">Senha:</label>
+        <input type="password" name="senha" id="senha" />
+      </div>
+
+      <br />
+
+      <div>
+        <label for="endereco">Endereço:</label>
+        <input type="text" name="endereco" id="endereco" />
+        <label for="numero">Número:</label>
+        <input type="number" name="numero" id="numero" />
+      </div>
+
+      <br />
+
+      <div>
+        <label for="obs">Observação:</label>
+        <textarea name="obs" id="obs"></textarea>
+      </div>
+
+      <br />
+
+      <div>
+        <label for="sexo">Sexo:</label>
+        <select name="sexo" id="sexo">
+          <option value="masculino">Masculino</option>
+          <option value="feminino">Feminino</option>
+          <option value="naoInformado">Prefiro não dizer</option>
+        </select>
+      </div>
+
+      <br />
+
+      <div>
+        <label for="satisfacao">Nível de satisfação</label>
+        <input type="range" name="satisfacao" id="satisfacao" />
+      </div>
+
+      <br />
+      <div>
+        <h2>Area Escolhida</h2>
+        <input type="radio" name="area" id="front-end" value="front-end" />
+        <label for="front-end">Front-end</label>
+        <input type="radio" name="area" id="back-end" value="back-end" />
+        <label for="back-end">Back-end</label>
+        <input type="radio" name="area" id="full-stack" value="full-stack" />
+        <label for="full-stack">Full-stack</label>
+      </div>
+      <br>
+        <div>
+            <input type="checkbox" name="aceito" id="aceito">
+            <label for="aceito">Aceito os termos de uso</label>
+
+            <input type="checkbox" name="aceito" id="novidade">
+            <label for="novidae">Desejo receber novidades</label>
+
+            <input type="checkbox" name="aceito" id="promocao">
+            <label for="promocao">Desejo receber promoções</label>
+        <div>
+        <br />
+        <div>
+            <label for="cor">Cor favorita:</label>
+            <input type="color" name="cor" id="cor" />
+        </div>
+        
+        </div>
+        <br>
+      <button type="submit">Enviar Formulário</button>
+    </form>
+  </body>
+</html>
